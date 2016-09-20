@@ -10,29 +10,29 @@ Due to problems with the PSPSDK subversion repository, this tutorial will explai
 
 1. Grab the Ubuntu .deb Package for your CPU-architecture from the [MinPSPW Sourceforge Page](http://sourceforge.net/projects/minpspw/).
 1. Open a bash terminal and issue the following commands.
-    * cd Downloads
-    * sudo dpkg -i minpspw.deb
-    * cd
-    * gedit .profile
+    * `cd Downloads`
+    * `sudo dpkg -i minpspw.deb`
+    * `cd`
+    * `gedit .profile`
         * Add the following lines to the bottom of the file, then save and close it.
         * export PATH=$PATH:/opt/pspsdk/bin
         * export PSPSDK=/opt/pspsdk
-    * sudo apt-get install zlib1g-dev
-    * sudo reboot
+    * `sudo apt-get install zlib1g-dev`
+    * `sudo reboot`
         * This will reboot your system, just log back into your user after it's done.
 1. Grab the latest PRO CFW sourcecode from the Mercurial Repository.
 1. Open a bash terminal and cd into the PRO CFW sourcecode folder, then issue the following commands.
-    * cd contrib/PrxEncrypter/
-    * make
-    * chmod +x PrxEncrypter
-    * sudo mv PrxEncrypter /opt/pspsdk/bin/
-    * gedit build.mak
+    * `cd contrib/PrxEncrypter/`
+    * `make`
+    * `chmod +x PrxEncrypter`
+    * `sudo mv PrxEncrypter /opt/pspsdk/bin/`
+    * `gedit build.mak`
         * Search for...
         * /usr/local/pspdev/bin/PrxEncrypter
         * ... and replace it with...
         * PrxEncrypter
         * ... then save the file and close it.
-    * sudo cp build.mak /opt/pspsdk/psp/sdk/lib/
+    * `sudo cp build.mak /opt/pspsdk/psp/sdk/lib/`
 
 Congratulations. You now have a KIRK signature compatible PSPSDK set up and are ready to compile PRO CFW.
 
