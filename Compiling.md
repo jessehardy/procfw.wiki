@@ -40,13 +40,13 @@ Congratulations. You now have a KIRK signature compatible PSPSDK set up and are 
 
 1. Grab the latest PRO CFW sourcecode from the Mercurial Repository.
 1. Open a bash terminal and cd into the PRO CFW sourcecode folder, then issue the following commands.
-    * make clean
-    * make clean_lib
-    * make build_lib
+    * `make clean`
+    * `make clean_lib`
+    * `make build_lib`
     * **Depending on the PRO version you wish to build this final command can be...**
-        * make CONFIG_620=1
-        * make CONFIG_635=1
-        * make CONFIG_639=1
+        * `make CONFIG_620=1`
+        * `make CONFIG_635=1`
+        * `make CONFIG_639=1`
 
 Congratulations. After waiting for the compilation process to finish, you should now have a newly created "dist" folder in your PRO CFW sourcecode directory, which contains ready to distribute PRO CFW installation executables.
 
