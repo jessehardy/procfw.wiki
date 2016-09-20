@@ -12,21 +12,21 @@ It will continue to provide you with new features, even after Sony drops the pla
 
 # Supported Kernel and Hardware Revisions
 
-* 6.20 [1g, 2g, 3g, 4g, 5g]
-* 6.35 [1g, 2g, 3g, 4g, 5g, 7g, 9g]
-* 6.39 [1g, 2g, 3g, 4g, 5g, 7g, 9g]
-* 6.60 [1g, 2g, 3g, 4g, 5g, 7g, 9g, 11g]
+* 6.20 `[1g, 2g, 3g, 4g, 5g]`
+* 6.35 `[1g, 2g, 3g, 4g, 5g, 7g, 9g]`
+* 6.39 `[1g, 2g, 3g, 4g, 5g, 7g, 9g]`
+* 6.60 `[1g, 2g, 3g, 4g, 5g, 7g, 9g, 11g]`
 
 # Downloads
 
-* 6.20 PRO-C2
-* 6.35 PRO-C2
-* 6.39 PRO-C2
-* 6.60 PRO-C2
-* OpenCMA for PS Vita (1.69 and below)
-* OpenCMA for PS Vita (1.80 including error fix)
-* ciso.py Cross Plattform ISO Compressor
-* ▾ OUTDATED FILES ▾
+* [6.20 PRO-C2](http://code.google.com/p/procfw/downloads/detail?name=620PRO-C2.rar&can=2&q=#makechanges)
+* [6.35 PRO-C2](http://code.google.com/p/procfw/downloads/detail?name=635PRO-C2.rar&can=2&q=#makechanges)
+* [6.39 PRO-C2](http://code.google.com/p/procfw/downloads/detail?name=639PRO-C2.rar&can=2&q=#makechanges)
+* [6.60 PRO-C2](http://code.google.com/p/procfw/downloads/detail?name=660PRO-C2.rar&can=2&q=#makechanges)
+* [OpenCMA for PS Vita (1.69 and below)](http://f28b750e.linkbucks.com/)
+* [OpenCMA for PS Vita (1.80 including error fix)](http://67ddb623.linkbucks.com/)
+* [ciso.py Cross Plattform ISO Compressor](http://f9a3ba73.linkbucks.com/)
+* [▾ OUTDATED FILES ▾](http://code.google.com/p/procfw/downloads/list)
 
 # Most frequently mentioned features
 
@@ -42,4 +42,4 @@ It will continue to provide you with new features, even after Sony drops the pla
 
 If you wish to help the project by other means than coding, then please consider donating a small amount of money to boost our working morale and help covering server costs for our online gaming server at www.prometheus.uk.to.
 
-DONATE
+[DONATE](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3U6FN6MDLANPN)
