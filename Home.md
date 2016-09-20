@@ -1,6 +1,7 @@
 ![procfw](https://github.com/jessehardy/procfw/blob/master/logo.png)
-***
 _X-Generation Aftermarket Firmware for Playstation Portable™_
+***
+
 
 **PRO Firmware** is a Aftermarket Firmware for Playstation Portable™.
 
