@@ -8,7 +8,7 @@ It requires you to have basic knowledge on how to handle a bash terminal.
 
 Due to problems with the PSPSDK subversion repository, this tutorial will explain an alternative and easier route on how to setup a minimalistic PSPSDK for compiling the PRO CFW.
 
-1. Grab the Ubuntu .deb Package for your CPU-architecture from the MinPSPW Sourceforge Page.
+1. Grab the Ubuntu .deb Package for your CPU-architecture from the [MinPSPW Sourceforge Page](http://sourceforge.net/projects/minpspw/).
 1. Open a bash terminal and issue the following commands.
     * cd Downloads
     * sudo dpkg -i minpspw.deb
