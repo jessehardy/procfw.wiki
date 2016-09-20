@@ -1,4 +1,4 @@
-![procfw](https://storage.googleapis.com/google-code-archive/v2/code.google.com/procfw/logo.png)
+![procfw](https://github.com/jessehardy/procfw/blob/master/logo.png)
 ***
 _X-Generation Aftermarket Firmware for Playstation Portable™_
 
